@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Personal Portfolio</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0f172a;
+color:white;
+line-height:1.6;
+}
+
+header{
+background:#020617;
+padding:20px 10%;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+font-size:30px;
+font-weight:bold;
+color:#38bdf8;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+font-weight:bold;
+transition:0.3s;
+}
+
+nav ul li a:hover{
+color:#38bdf8;
+}
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero-content h1{
+font-size:60px;
+margin-bottom:20px;
+}
+
+.hero-content span{
+color:#38bdf8;
+}
+
+.hero-content p{
+font-size:20px;
+max-width:700px;
+margin:auto;
+}
+
+.btn{
+display:inline-block;
+margin-top:30px;
+padding:14px 30px;
+background:#38bdf8;
+color:#0f172a;
+text-decoration:none;
+font-weight:bold;
+border-radius:8px;
+transition:0.3s;
+}
+
+.btn:hover{
+transform:translateY(-5px);
+}
+
+.section{
+padding:100px 10%;
+}
+
+.title{
+text-align:center;
+font-size:40px;
+margin-bottom:50px;
+color:#38bdf8;
+}
+
+.card{
+background:#1e293b;
+padding:35px;
+border-radius:12px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.box{
+background:#1e293b;
+padding:30px;
+border-radius:12px;
+transition:0.3s;
+}
+
+.box:hover{
+transform:translateY(-10px);
+}
+
+.box h3{
+margin-bottom:15px;
+color:#38bdf8;
+}
+
+.contact{
+display:flex;
+flex-direction:column;
+gap:15px;
+font-size:18px;
+}
+
+footer{
+background:#020617;
+padding:20px;
+text-align:center;
+}
+
+@media(max-width:768px){
+
+nav{
+flex-direction:column;
+gap:20px;
+}
+
+nav ul{
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.hero-content h1{
+font-size:40px;
+}
+
+.hero-content p{
+font-size:16px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<nav>
+
+<div class="logo">Portfolio</div>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+</header>
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+
+<h1>Hello, I'm <span>Alex Carter</span></h1>
+
+<p>
+A passionate frontend developer creating responsive and modern websites using HTML and CSS.
+</p>
+
+<a href="#projects" class="btn">View Projects</a>
+
+</div>
+
+</section>
+
+<section class="section" id="about">
+
+<h2 class="title">About Me</h2>
+
+<div class="card">
+
+<p>
+I am a web development student focused on building clean, responsive, and user-friendly websites. I enjoy learning modern web technologies and creating real-world projects.
+</p>
+
+<br>
+
+<p><strong>Education:</strong> Bachelor of Computer Applications</p>
+
+<p><strong>Skills:</strong> HTML, CSS, JavaScript, GitHub</p>
+
+<p><strong>Goal:</strong> Become a Full Stack Web Developer</p>
+
+</div>
+
+</section>
+
+<section class="section" id="skills">
+
+<h2 class="title">Skills</h2>
+
+<div class="grid">
+
+<div class="box">
+<h3>HTML5</h3>
+<p>Semantic and structured web page development.</p>
+</div>
+
+<div class="box">
+<h3>CSS3</h3>
+<p>Responsive layouts and modern website design.</p>
+</div>
+
+<div class="box">
+<h3>JavaScript</h3>
+<p>Interactive and dynamic web applications.</p>
+</div>
+
+<div class="box">
+<h3>Git & GitHub</h3>
+<p>Version control and project management.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="projects">
+
+<h2 class="title">Projects</h2>
+
+<div class="grid">
+
+<div class="box">
+<h3>Portfolio Website</h3>
+<p>Responsive portfolio website using HTML and CSS.</p>
+</div>
+
+<div class="box">
+<h3>Landing Page</h3>
+<p>Modern business landing page design project.</p>
+</div>
+
+<div class="box">
+<h3>Student Dashboard</h3>
+<p>Dashboard interface for managing student activities.</p>
+</div>
+
+<div class="box">
+<h3>Blog Website</h3>
+<p>Responsive multi-page blog website project.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="contact">
+
+<h2 class="title">Contact</h2>
+
+<div class="card contact">
+
+<p>Email: alexcarter@gmail.com</p>
+
+<p>Phone: +91 9876543210</p>
+
+<p>Location: Kolkata, India</p>
+
+<p>LinkedIn: linkedin.com/in/alexcarter</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Alex Carter Portfolio</p>
+
+</footer>
+
+</body>
+</html>
